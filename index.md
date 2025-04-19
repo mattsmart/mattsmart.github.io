@@ -34,10 +34,10 @@ title: Matthew Smart
 </div>
 </div>
 
-Hi, I’m Matt, a researcher working at the intersection of machine learning, applied mathematics, and computational biology.
+Hi, I’m Matt, a researcher working at the intersection of biological physics, applied mathematics, and machine learning.
 
-I build minimal models to understand how biological and artificial systems store and process information, 
-allowing them to balance intrinsic self-organization with flexibility to environmental cues.
+I develop minimal models to study how biological and artificial systems store and process information 
+to achieve a balance between intrinsic self-organization and environmental adaptation.
 <br/>
 <br/>
 
