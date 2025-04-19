@@ -24,5 +24,5 @@ Hi, I’m Matt, a researcher working at the intersection of machine learning, ap
 I build minimal models to understand how biological and artificial systems store and process information, 
 allowing them to balance intrinsic self-organization with flexibility to environmental cues.
 
-📬 **Email**  
-matt [at] mattsmart [dot] net
+### 📬 Email  
+mail [at] mattsmart [dot] net
