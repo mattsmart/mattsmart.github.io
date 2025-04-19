@@ -7,7 +7,7 @@ title: Matthew Smart
 
 I'm a researcher working at the intersection of machine learning, biology, and dynamical systems.
 
-I build minimal models to understand how complex biological and artificial systems self-organize and learn.
+I build minimal models to understand how complex biological and artificial systems process and store information to self-organize into structured forms. 
 
 More soon.
 
