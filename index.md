@@ -1,14 +1,12 @@
 ---
-title: biomodels
-description: Public site to host info related to the biomodels repo
-layout: page
+layout: default
+title: Matthew Smart
 ---
 
-## Overview
-Simple website to display modelling projects developed in [mattsmart/biomodels](https://github.com/mattsmart/biomodels)
+# Hello — I'm Matthew Smart
 
-## Site map
-- [homepage](https://mattsmart.github.io/)
-- [pages/placeholder_A](https://mattsmart.github.io/pages/placeholder_A)
-- [pages/placeholder_B](https://mattsmart.github.io/pages/placeholder_B)
-- [pages/tutorial](https://mattsmart.github.io/pages/tutorial)
+I'm a researcher working at the intersection of machine learning, biology, and dynamical systems.
+
+I build minimal models to understand how complex systems learn, stabilize, and self-organize.
+
+More soon.
