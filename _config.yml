@@ -1,2 +1,7 @@
 description: Modeling dynamics, learning, and memory in biological and artificial systems.
 theme: minima
+
+nav_pages:
+  - title: Publications
+  - url: /publications/
+  
