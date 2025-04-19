@@ -3,9 +3,24 @@ layout: default
 title: Matthew Smart 
 ---
 
-<div style="float: left; margin: 0 20px 20px 0; text-align: center;">
+<style>
+@media (max-width: 768px) {
+  .profile-block {
+    float: none !important;
+    text-align: center;
+    margin: 0 auto 2em auto !important;
+  }
+  .profile-block img {
+    float: none !important;
+    display: block;
+    margin: 0 auto 1em auto !important;
+  }
+}
+</style>
+
+<div class="profile-block" style="float: left; margin: 0 20px 20px 20px; text-align: center;">
   <img src="/assets/profile_avatar_hd.jpg" alt="Matthew Smart"
-       style="width: 220px; border-radius: 50%; margin-left: 12px;" />
+       style="width: 220px; border-radius: 50%; object-fit: cover; object-position: 60% center;" />
   <div style="margin-top: 10px;">
     <a href="https://github.com/mattsmart" target="_blank">
       <img src="https://img.shields.io/badge/GitHub-000?logo=github&logoColor=white" alt="GitHub" />
@@ -23,6 +38,9 @@ Hi, I’m Matt, a researcher working at the intersection of machine learning, ap
 
 I build minimal models to understand how biological and artificial systems store and process information, 
 allowing them to balance intrinsic self-organization with flexibility to environmental cues.
+<br/>
+<br/>
 
 ### 📬 Email  
+
 mail [at] mattsmart [dot] net
