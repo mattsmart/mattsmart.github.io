@@ -1,19 +1,29 @@
-<header class="site-header">
+<header class="site-header" role="banner">
   <div class="wrapper">
 
-    <a class="site-title" rel="author" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+    <!-- Left-aligned site title -->
+    <a class="site-title" rel="author" href="{{ "/" | relative_url }}">{{ site.title | escape }}</a>
 
+    <!-- Top-right nav toggle (mobile-friendly) -->
     <nav class="site-nav">
-      <input type="checkbox" id="nav-trigger" />
+      <input type="checkbox" id="nav-trigger" class="nav-trigger" />
       <label for="nav-trigger">
-        <span class="menu-icon"></span>
+        <span class="menu-icon">
+          <svg viewBox="0 0 18 15" width="18px" height="15px">
+            <path fill="#424242"
+              d="M1,1h16M1,7.5h16M1,14h16"/>
+          </svg>
+        </span>
       </label>
 
-      <ul class="nav-list">
-        {% for item in site.nav_pages %}
-          <li><a class="page-link" href="{{ item.url }}">{{ item.title }}</a></li>
-        {% endfor %}
-      </ul>
+      <!-- Custom nav loop from _config.yml -->
+      <div class="trigger">
+        <ul class="nav-list">
+          {% for item in site.nav_pages %}
+            <li><a class="page-link" href="{{ item.url }}">{{ item.title }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
     </nav>
 
   </div>
