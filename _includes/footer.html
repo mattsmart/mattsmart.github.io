@@ -1,8 +1,29 @@
-<footer class="site-footer" style="font-size: 0.9em; color: #888;">
-  <div class="wrapper" style="max-width: 960px; margin: auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem;">
-    <div style="flex: 1; min-width: 200px;">Matthew Smart</div>
-    <div style="flex: 1; min-width: 200px; text-align: right;">
-      Modeling dynamics, learning, and memory in biological and artificial systems.
-    </div>
+<style>
+  .footer-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    max-width: 960px;
+    margin: auto;
+    padding: 1em;
+    font-size: 0.9em;
+    color: #888;
+  }
+
+  @media (max-width: 768px) {
+    .footer-wrapper {
+      flex-direction: column;
+      text-align: center;
+      gap: 0.5em;
+      color: #888;
+    }
+  }
+</style>
+
+<footer class="site-footer">
+  <div class="footer-wrapper">
+    <div>Matthew Smart</div>
+    <div>Modeling dynamics, learning, and memory in biological and artificial systems.</div>
   </div>
 </footer>
