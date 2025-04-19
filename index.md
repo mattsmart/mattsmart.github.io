@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Matthew Smart
+title: Matthew Smart 
 ---
 
 # Hello — I'm Matthew Smart
