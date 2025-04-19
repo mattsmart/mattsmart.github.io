@@ -3,9 +3,10 @@ layout: default
 title: Matthew Smart 
 ---
 
-# Hi, I’m Matthew Smart
+<img src="/assets/profile_avatar_220.jpg" alt="Matthew Smart"
+     style="width: 220px; border-radius: 50%; float: left; margin: 0 20px 10px 0;" />
 
-I'm a researcher working at the intersection of machine learning, biology, and dynamical systems.
+Hi, I’m **Matthew Smart**, a researcher working at the intersection of biology, applied mathematics, and machine learning.
 
 I build minimal models to understand how complex biological and artificial systems process and store information to self-organize into structured forms. 
 
