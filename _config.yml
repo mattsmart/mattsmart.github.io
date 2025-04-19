@@ -3,7 +3,6 @@ theme: minima
 
 nav_pages:
   - title: Publications
-  - url: /pages/publications/
-  - title: Miscellaneous
-  - url: /pages/tutorial/
-  
+    url: /pages/publications/
+#  - title: Miscellaneous
+#    url: /pages/tutorial/
