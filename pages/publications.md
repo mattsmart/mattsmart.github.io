@@ -39,7 +39,7 @@ International Conference on Learning Representations (ICLR).
 </span>
 *Selected for Oral Presentation [acceptance rate: 1.8%]*
 
-- **2021** — *Kirby, D., *Rothschild, J., ***Smart, M.**, and Zilman, A.   
+- **2021** — \*Kirby, D., \*Rothschild, J., \***Smart, M.**, and Zilman, A.   
 [*Pleiotropy enables specific and  accurate signaling in the presence of ligand cross talk*](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.103.042401)   
 <span style="display:block; padding-bottom: 0.2em;">
 Phys. Rev. E, 103, 042401.
