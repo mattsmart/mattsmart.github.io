@@ -1,5 +1,10 @@
-<footer class="site-footer">
-  <div class="wrapper">
-    <p>© {{ site.time | date: '%Y' }} {{ site.title }} · {{ site.description }}</p>
+<footer class="site-footer" style="font-size: 0.9em; color: #888;">
+  <div style="display: flex; justify-content: space-between; flex-wrap: wrap;">
+    <div style="text-align: left;">
+      <p style="margin: 0;">{{ site.title }}</p>
+    </div>
+    <div style="text-align: right;">
+      <p style="margin: 0;">{{ site.description }}</p>
+    </div>
   </div>
 </footer>
