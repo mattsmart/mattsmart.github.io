@@ -6,20 +6,20 @@
 </footer>
 
 <style>
-  .footer-flex {
+  .footer-wrapper {
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: nowrap;
+    max-width: 700px; /* Match your content width here */
+    margin: 0 auto;
+    padding: 1em;
     font-size: 0.9em;
     color: #888;
-    max-width: 960px;  /* Ensures alignment with site content */
-    margin: 0 auto;    /* Center the footer horizontally */
-    padding: 1em;
   }
 
   @media (max-width: 768px) {
-    .footer-flex {
+    .footer-wrapper {
       flex-direction: column;
       text-align: center;
       gap: 0.5em;

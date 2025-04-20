@@ -38,12 +38,18 @@ Hi, I’m Matt, a researcher working at the intersection of biological physics, 
 
 <!-- COMMENT
 I develop minimal models to study how biological and artificial systems store and process information 
-in ways that balance self-organization and environmental adaptation.-->
+in ways that balance self-organization and environmental adaptation.
+-->
 <!-- COMMENT
 From gene networks to neural circuits, biological systems exhibit remarkable capacities for 
 self-organization and adaptation to external signals. I develop minimal mathematical models to 
 explore these phenomena, drawing parallels between biological systems and modern machine learning approaches
-to advance our understanding of both.-->
+to advance our understanding of both.
+-->
+<!-- COMMENT
+Biological systems — from cells and tissues to neural circuits — 
+Biological systems — from single cells to multicellular tissues and neural circuits
+-->
 Biological systems — from cells and tissues to neural circuits — exhibit remarkable capacities for 
 self-organization and adaptation to external signals. I develop minimal mathematical models to study 
 these dynamics, drawing parallels between biological information processing and machine learning 
