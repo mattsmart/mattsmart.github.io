@@ -17,8 +17,14 @@
   color: #888;
   font-weight: normal;
   line-height: 1.4;
-  //box-shadow: none !important;  // ✅ REMOVE that subtle shadow
-  border-top: none !important;   // ✅ gets rid of double line
+
+  /* 🔥 Kill Minima's border + shadow across all browsers */
+  border-top: none !important;  // ✅ gets rid of double line
+  box-shadow: none !important;  // ✅ REMOVE that subtle shadow
+}
+
+.footer-flex {
+
 }
 
 .footer-flex {
@@ -27,6 +33,8 @@
   align-items: center;
   flex-wrap: wrap; // ✅ allow wrapping to avoid squeezing
   gap: 0.5em;
+  //border-top: 1px solid #eaeaea;
+  //padding-top: 1em;
 }
 
 .footer-left {
