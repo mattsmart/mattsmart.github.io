@@ -17,7 +17,8 @@
   color: #888;
   font-weight: normal;
   line-height: 1.4;
-  border-top: none !important;   // ✅ gets rid of double line
+  box-shadow: none !important;  // ✅ REMOVE that subtle shadow
+  //border-top: none !important;   // ✅ gets rid of double line
 }
 
 .footer-flex {
@@ -33,6 +34,7 @@
 
 .footer-right {
   text-align: right;
+  margin-left: auto; // ✅ THIS ensures the right div pushes away from the left
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
