@@ -38,7 +38,7 @@ Hi, I’m Matt, a researcher working at the intersection of biological physics, 
 
 <!-- COMMENT
 I develop minimal models to study how biological and artificial systems store and process information 
-to achieve a balance between intrinsic self-organization and environmental adaptation.-->
+in ways that balance self-organization and environmental adaptation.-->
 <!-- COMMENT
 From gene networks to neural circuits, biological systems exhibit remarkable capacities for 
 self-organization and adaptation to external signals. I develop minimal mathematical models to 
@@ -51,6 +51,4 @@ to advance our understanding of both.
 <br/>
 <br/>
 
-### 📬 Email  
-
-mail [at] mattsmart [dot] net
+ 📬 **Email**:  mail [at] mattsmart [dot] net
