@@ -1,20 +1,25 @@
 .site-footer {
-  background: #f9f9f9; /* optional */
+  background: #f9f9f9;         /* Optional: visual separation */
   padding: 1em 0;
   font-size: 0.9em;
   color: #888;
+  font-weight: normal;
+  line-height: 1.4;
 }
 
 .footer-flex {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  font-weight: normal;
-  line-height: 1.4;
+  flex-wrap: nowrap;
 }
 
-.footer-left,
+.footer-left {
+  text-align: left;
+}
+
 .footer-right {
+  text-align: right;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -29,6 +34,7 @@
 
   .footer-left,
   .footer-right {
+    text-align: center;
     white-space: normal;
   }
 }
