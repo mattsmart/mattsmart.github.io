@@ -31,10 +31,15 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  flex-wrap: wrap; // ✅ allow wrapping to avoid squeezing
+  flex-wrap: wrap;
   gap: 0.5em;
+
+  /* ✅ Add visible top line without needing a background */
+  width: 100%;
   border-top: 1px solid #eaeaea;
+  margin-top: 2em;
   padding-top: 1em;
+  background-color: transparent;  // optional, just to be safe
 }
 
 .footer-left {
