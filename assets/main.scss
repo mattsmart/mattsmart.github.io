@@ -11,13 +11,13 @@
 }
 
 .site-footer {
-  background: #f9f9f9;
-  padding: 1em 0;
+  //background: #f9f9f9;
+  //padding: 1em 0;
   font-size: 0.9em;
   color: #888;
   font-weight: normal;
   line-height: 1.4;
-  box-shadow: none !important;  // ✅ REMOVE that subtle shadow
+  //box-shadow: none !important;  // ✅ REMOVE that subtle shadow
   //border-top: none !important;   // ✅ gets rid of double line
 }
 
@@ -25,7 +25,8 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  flex-wrap: nowrap;
+  flex-wrap: wrap; // ✅ allow wrapping to avoid squeezing
+  gap: 0.5em;
 }
 
 .footer-left {
@@ -40,16 +41,17 @@
   text-overflow: ellipsis;
 }
 
+
 @media (max-width: 768px) {
   .footer-flex {
     flex-direction: column;
     text-align: center;
-    gap: 0.5em;
   }
 
   .footer-left,
   .footer-right {
-    text-align: center;
-    white-space: normal;
+    margin-left: 0;         // ✅ Remove push-to-right
+    text-align: center;     // ✅ Center text
+    white-space: normal;    // ✅ Allow wrapping
   }
 }
