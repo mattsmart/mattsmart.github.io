@@ -58,5 +58,5 @@ to advance our understanding of both.
 <br/>
 
 <p style="margin-top: 1em;">
-  <strong>Contact:</strong> &nbsp; mail [at] mattsmart [dot] net
+  <strong>📬 Contact:</strong> &nbsp; mail [at] mattsmart [dot] net
 </p>
