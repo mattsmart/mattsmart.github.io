@@ -24,7 +24,7 @@ Proceedings of the National Academy of Sciences, 121(41), e2409330121
 [*A minimal dynamical system and  analog circuit for non-associative learning*](https://ieeexplore.ieee.org/document/10886642)  
 IEEE Conference on Decision and Control (CDC)
 
-- **2024** — **Smart, M.**, Shvartsman, S. Y., and Nunley, H.  
+- **2023** — **Smart, M.**, Shvartsman, S. Y., and Nunley, H.  
 [*A model of replicating coupled oscillators generates naturally occurring cell networks*](https://journals.biologists.com/dev/article/150/22/dev202187/334716/A-model-of-replicating-coupled-oscillators)   
 Development, 150(22), dev202187
 
@@ -32,7 +32,7 @@ Development, 150(22), dev202187
 [*Emergent properties of collective gene-expression patterns in multicellular systems*](https://www.cell.com/cell-reports-physical-science/fulltext/S2666-3864(23)00002-4)   
 Cell Reports Physical Science, 101247
 
-- **2023** — **Smart, M.** and Zilman, A.  
+- **2021** — **Smart, M.** and Zilman, A.  
 [*On the mapping between Hopfield networks and Restricted Boltzmann Machines*](https://openreview.net/forum?id=RGJbergVIoO)   
 <span style="display:block; padding-bottom: 0.2em;">
 International Conference on Learning Representations (ICLR)
@@ -51,11 +51,11 @@ Phys. Rev. E, 103, 042401
 [*Roles of phenotypic heterogeneity and microenvironment feedback in early tumor development*](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.103.032407)   
 Phys. Rev. E, 103, 032407
 
-- **2021** — **Smart, M.**, Rajagopal, A., Liu, W-K., and Ha, B-Y.  
+- **2017** — **Smart, M.**, Rajagopal, A., Liu, W-K., and Ha, B-Y.  
 [*Opposing effects of cationic  antimicrobial peptides and divalent cations on bacterial lipopolysaccharides*](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.96.042405)   
 Phys.  Rev. E, 96, 042405
 
-- **2017** — Wong, M. J. Q., Liang, X., **Smart, M.**, Tang, L., Moore, R., Ingalls, B., and Dong, T. G.   
+- **2016** — Wong, M. J. Q., Liang, X., **Smart, M.**, Tang, L., Moore, R., Ingalls, B., and Dong, T. G.   
 [*Microbial Herd Protection Mediated by Antagonistic Interaction in Polymicrobial Communities*](https://journals.asm.org/doi/full/10.1128/AEM.02210-16)   
 Applied and Environmental Microbiology, 82(23), 6881–6888
 
