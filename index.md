@@ -18,7 +18,7 @@ title: Matthew Smart
 }
 </style>
 
-<div class="profile-block" style="float: left; margin: 0 20px 20px 20px; text-align: center;">
+<div class="profile-block" style="float: left; margin: 0 30px 20px 20px; text-align: center;">
   <img src="/assets/profile_avatar_hd.jpg" alt="Matthew Smart"
        style="width: 220px; border-radius: 50%; object-fit: cover; object-position: 60% center;" />
 <div style="display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin: 1em 0;">
@@ -51,4 +51,6 @@ to advance our understanding of both.
 <br/>
 <br/>
 
- 📬**Contact:**  &nbsp; mail [at] mattsmart [dot] net
+<p style="margin-top: 1em;">
+  <strong>📬 Contact:</strong> &nbsp; mail [at] mattsmart [dot] net
+</p>

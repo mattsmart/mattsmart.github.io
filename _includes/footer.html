@@ -1,29 +1,25 @@
+<footer class="site-footer">
+  <div class="wrapper footer-flex">
+    <div>Matthew Smart</div>
+    <div>{{ site.description }}</div>
+  </div>
+</footer>
+
 <style>
-  .footer-wrapper {
+  .footer-flex {
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: nowrap;
-    max-width: 960px;
-    margin: auto;
-    padding: 1em;
     font-size: 0.9em;
     color: #888;
   }
 
   @media (max-width: 768px) {
-    .footer-wrapper {
+    .footer-flex {
       flex-direction: column;
       text-align: center;
       gap: 0.5em;
-      color: #888;
     }
   }
 </style>
-
-<footer class="site-footer">
-  <div class="footer-wrapper">
-    <div>Matthew Smart</div>
-    <div>{{site.description}}</div>
-  </div>
-</footer>
