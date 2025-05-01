@@ -50,6 +50,18 @@ to advance our understanding of both.
 Biological systems — from cells and tissues to neural circuits — 
 Biological systems — from single cells to multicellular tissues and neural circuits
 -->
+<!-- COMMENT
+Biological systems — from cells and tissues to neural circuits — exhibit remarkable capacities for 
+self-organization and adaptation to external signals. I develop minimal mathematical models to study 
+these dynamics, drawing parallels between biological information processing and machine learning 
+to advance our understanding of both.
+-->
+<!-- COMMENT
+I study how biological systems store and process information, with the goal of identifying general computational principles that inform learning in artificial systems.
+-->
+<!-- COMMENT
+The self-attention operator performs a data dependent linear transformation of its input.
+-->
 Biological systems — from cells and tissues to neural circuits — exhibit remarkable capacities for 
 self-organization and adaptation to external signals. I develop minimal mathematical models to study 
 these dynamics, drawing parallels between biological information processing and machine learning 
