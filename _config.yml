@@ -5,11 +5,12 @@ description: Learning and pattern formation across biological and artificial sys
 theme: minima
 
 nav_pages:
-  - title: About
+  - title: Home
     url: /
   - title: Publications
     url: /publications/
   - title: Projects
     url: /projects/
+
 #  - title: Miscellaneous  - uncomment to add to nav bar (if commented, still live but URL secret)
 #    url: /tutorial/
