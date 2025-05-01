@@ -11,10 +11,10 @@ layout: page
 In-context learning refers to the ability of models to generalize from examples presented only at inference time — without parameter updates.
 We study this behavior through the lens of **associative memory**, where a system retrieves stored patterns based on partial input.
 
-*ICML submission (2025), arXiv:2502.05164*  
+[[Preprint]](https://arxiv.org/abs/2502.05164) *ICML 2025 - Selected for Spotlight Presentation*  
 We introduce *in-context denoising* as a probe task to analyze how attention heads process information.
 We connect this behavior to associative memory (**Hopfield networks** and their modern, dense variants), with the trained attention mechanism acting as a single gradient step in a context-dependent associative memory landscape.  
-[Read the paper](https://arxiv.org/abs/2502.05164)
+
 
 ---
 
@@ -27,7 +27,6 @@ We characterize this phenomenon and its various hallmarks mathematically. We ide
 
 [[Paper]](https://ieeexplore.ieee.org/document/10886642)  *IEEE Conference on Decision and Control (CDC), 2024*  
 We demonstrate that this elementary form of learning, observed across living systems, can be implemented in a simple analog (electrical) circuit.  
-
 
 
 ---
@@ -55,7 +54,7 @@ The model reveals self-organized behaviors — including multi-stability of tiss
 
 ### Connecting Hopfield networks to Restricted Boltzmann Machines
 
-[[Paper]](https://openreview.net/forum?id=RGJbergVIoO) *ICLR 2021* - **Selected for Oral presentation (top 2%)**  
+[[Paper]](https://openreview.net/forum?id=RGJbergVIoO) *ICLR 2021 - Selected for Oral Presentation (top 2%)*  
 We formally show that **Hopfield networks with correlated patterns can be mapped to Restricted Boltzmann Machines (RBMs) with orthogonal weights**.
 Experiments on the MNIST dataset demonstrate that this mapping provides a useful deterministic initialization to the RBM weights.
 Furthermore, the connection to interpretable Hopfield networks offers a lens for understanding the learning dynamics of RBMs.  
