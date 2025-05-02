@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Matthew Smart 
+title: Home 
 ---
 
 <style>
