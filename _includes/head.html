@@ -11,4 +11,11 @@
 
   <!-- Favicon or other theme assets -->
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" type="image/x-icon">
+
+  <!-- Change how URL appears in discord etc. -->
+  <meta property="og:title" content="{% if page.title != 'Home' %}{{ page.title }} | {% endif %}{{ site.title }}">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:description" content="{{ site.description }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+
 </head>
