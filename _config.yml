@@ -7,10 +7,9 @@ theme: minima
 nav_pages:
   - title: Home
     url: /
-  - title: Publications
-    url: /publications/
   - title: Projects
     url: /projects/
-
+  - title: Publications
+    url: /publications/
 #  - title: Miscellaneous  - uncomment to add to nav bar (if commented, still live but URL secret)
 #    url: /tutorial/
