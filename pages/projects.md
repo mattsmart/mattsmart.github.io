@@ -29,6 +29,18 @@ We demonstrate that this elementary form of learning, observed across living sys
 
 
 ---
+<!-- 
+<div style="display: flex; align-items: center; gap: 1em;">
+  <img src="/assets/images/kuramoto.png" alt="Kuramoto model" style="width: 150px; height: auto;" />
+  <div>
+    <h2>Growing networks of coupled oscillators</h2>
+    <p>In biological systems, cellular division is governed by internal oscillations and modulated by interactions with neighboring cells.
+Motivated by this process, we propose a new class of **growing dynamical systems** where individual oscillators replicate upon completing a cycle, recursively shaping the collective network.
+</p>
+    <a href="/projects/kuramoto">Read more</a>
+  </div>
+</div>
+-->
 
 ## Growing networks of coupled oscillators
 In biological systems, cellular division is governed by internal oscillations and modulated by interactions with neighboring cells.
