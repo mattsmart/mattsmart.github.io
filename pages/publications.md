@@ -13,7 +13,7 @@ li {
 ## Preprints
 - **2025** — **Smart, M.**, Bietti, A., and Sengupta, A. M.   
 [*In-context denoising with one-layer  transformers: connections between attention and associative memory retrieval*](https://arxiv.org/abs/2502.05164)   
-arXiv:2502.05164
+Accepted to ICML 2025 **(Oral Presentation)**. arXiv:2502.05164
 
 ## Peer-Reviewed Publications
 - **2024** — **Smart, M.**, Shvartsman, S. Y., and Mönnigmann, M.   
@@ -40,7 +40,7 @@ International Conference on Learning Representations (ICLR)
 *Selected for Oral Presentation [acceptance rate: 1.8%]*
 
 - **2021** — \*Kirby, D., \*Rothschild, J., \***Smart, M.**, and Zilman, A.   
-[*Pleiotropy enables specific and  accurate signaling in the presence of ligand cross talk*](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.103.042401)   
+[*Pleiotropy enables specific and accurate signaling in the presence of ligand cross talk*](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.103.042401)   
 <span style="display:block; padding-bottom: 0.2em;">
 Phys. Rev. E, 103, 042401
 </span>

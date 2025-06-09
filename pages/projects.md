@@ -7,11 +7,13 @@ layout: page
 
 *A summary of recent research projects at the intersection of biology, learning, and computation.*
 
+---
+
 ## In-context denoising with one-layer transformers
 In-context learning refers to the ability of models to generalize from examples presented only at inference time — without parameter updates.
 We study this behavior through the lens of **associative memory**, where a system retrieves stored patterns based on partial input.
  
-**[ICML 2025 - Selected for Spotlight Presentation](https://arxiv.org/abs/2502.05164)**  
+**[ICML 2025 - Selected for Oral Presentation](https://arxiv.org/abs/2502.05164)**  
 We introduce *in-context denoising* as a probe task to analyze how attention heads process information.
 We connect this behavior to associative memory (**Hopfield networks** and their modern, dense variants), with the trained attention mechanism acting as a single gradient step in a context-dependent associative memory landscape.  
 
