@@ -21,7 +21,7 @@ We connect this behavior to associative memory (**Hopfield networks** and their 
 ---
 
 ## Minimal motifs for habituating systems  
-Habituation is a basic form of non-associative learning that enables organisms to suppress repetitive stimuli — yet it lacks a broadly accepted mathematical framework.
+Habituation is a basic form of non-associative learning that enables organisms to suppress repetitive stimuli, yet it lacks a broadly accepted mathematical framework.
  
 **[PNAS, 2024](https://www.pnas.org/doi/10.1073/pnas.2409330121)**  
 We characterize this phenomenon and its various hallmarks mathematically. We identify the simplest dynamical circuits (**state-space models**) that can facilitate this capability.  
