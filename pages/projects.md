@@ -3,8 +3,9 @@ title: Projects
 permalink: /projects/
 published: true
 layout: page
-class: projects-page
 ---
+
+<div class="projects-page">
 
 *A summary of recent research projects at the intersection of biology, learning, and computation.*
 
@@ -72,3 +73,6 @@ The model reveals self-organized behaviors — including multi-stability of tiss
 We formally show that **Hopfield networks with correlated patterns** can be mapped to **Restricted Boltzmann Machines (RBMs) with orthogonal weights**.
 Experiments on the MNIST dataset demonstrate that this mapping provides a useful deterministic initialization to the RBM weights.
 Furthermore, the connection to interpretable Hopfield networks offers a lens for understanding the learning dynamics of RBMs.  
+
+
+</div>
