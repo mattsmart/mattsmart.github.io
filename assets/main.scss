@@ -68,3 +68,32 @@
     white-space: normal;    // ✅ Allow wrapping
   }
 }
+
+
+/* -------------------------------
+   Project page spacing & link softening
+   ------------------------------- */
+
+/* Softer global link color */
+a {
+  color: #2b4f9c;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #3d63b8;
+  text-decoration: underline;
+}
+
+/* Nicer horizontal rule (the --- separators) */
+body.projects hr {
+  margin: 3rem 0;
+  border: none;
+  border-top: 1px solid #ddd;
+}
+
+/* Slightly better spacing for section headers (used on Projects page) */
+body.projects h3 {
+  margin-top: 2.2rem;
+  margin-bottom: 0.7rem;
+}

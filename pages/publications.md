@@ -18,11 +18,13 @@ Accepted to ICML 2025 **(Oral Presentation)**. *arXiv:2502.05164*
 -->
 
 ### Peer-Reviewed Publications
+
 - **2025** — **Smart, M.**, Bietti, A., and Sengupta, A. M.   
 [In-context denoising with one-layer  transformers: connections between attention and associative memory retrieval](https://openreview.net/forum?id=F08lzoBgad)   
-International Conference on Machine Learning (ICML)  
+<span style="display:block; padding-bottom: 0.2em;">
+*International Conference on Machine Learning (ICML) 2025*
 </span>
-**Selected for Oral Presentation (~1% of submissions)**
+**Selected for Oral Presentation (~ 2% of submissions)**
 
 - **2024** — **Smart, M.**, Shvartsman, S. Y., and Mönnigmann, M.   
 [Minimal motifs for habituating systems](https://www.pnas.org/doi/abs/10.1073/pnas.2409330121)   
@@ -43,7 +45,7 @@ International Conference on Machine Learning (ICML)
 - **2021** — **Smart, M.** and Zilman, A.  
 [On the mapping between Hopfield networks and Restricted Boltzmann Machines](https://openreview.net/forum?id=RGJbergVIoO)   
 <span style="display:block; padding-bottom: 0.2em;">
-*International Conference on Learning Representations (ICLR)*
+*International Conference on Learning Representations (ICLR) 2021*
 </span>
 **Selected for Oral Presentation (~ 2% of submissions)**
 
