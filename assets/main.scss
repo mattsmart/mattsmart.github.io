@@ -85,15 +85,15 @@ a:hover {
   text-decoration: underline;
 }
 
-/* Nicer horizontal rule (the --- separators) */
-body.projects-page hr {
+/* Nicer horizontal rule (the --- separators) -- try body.projects-page */
+hr {
   margin: 3rem 0;
   border: none;
   border-top: 1px solid #ddd;
 }
 
 /* Slightly better spacing for section headers (used on Projects page) */
-body.projects-page h3 {
+h3 {
   margin-top: 2.2rem;
   margin-bottom: 0.7rem;
 }
