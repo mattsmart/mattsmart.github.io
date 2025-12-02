@@ -9,7 +9,7 @@ layout: page
 
 ---
 
-## In-context denoising with one-layer transformers
+### In-context denoising with one-layer transformers
 In-context learning refers to the ability of models to generalize from examples presented only at inference time — without parameter updates.
 We study this behavior through the lens of **associative memory**, where a system retrieves stored patterns based on partial input.
  
@@ -20,7 +20,7 @@ We connect this behavior to associative memory (Hopfield networks and their mode
 
 ---
 
-## Minimal motifs for habituating systems  
+### Minimal motifs for habituating systems  
 Habituation is a basic form of non-associative learning that enables organisms to suppress repetitive stimuli, yet it lacks a broadly accepted mathematical framework.
  
 **[PNAS, 2024](https://www.pnas.org/doi/10.1073/pnas.2409330121)**  
@@ -44,7 +44,7 @@ Motivated by this process, we propose a new class of **growing dynamical systems
 </div>
 -->
 
-## Growing networks of coupled oscillators
+### Growing networks of coupled oscillators
 In biological systems, cellular division is governed by internal oscillations and modulated by interactions with neighboring cells.
 Motivated by this process, we propose a new class of **growing dynamical systems** where individual oscillators replicate upon completing a cycle, recursively shaping the collective network.
 
@@ -55,7 +55,7 @@ Despite having only three tunable parameters, the system reproduces the majority
 
 ---
 
-## Collective gene-expression patterns in multicellular systems
+### Collective gene-expression patterns in multicellular systems
 How do multicellular systems, which are made up of genetically identical cells, achieve and maintain diverse patterned states while remaining responsive to intercellular and environmental signals?
 
 **[Cell Reports Physical Science, 2023](https://www.cell.com/cell-reports-physical-science/fulltext/S2666-3864(23)00002-4)**  
@@ -65,9 +65,9 @@ The model reveals self-organized behaviors — including multi-stability of tiss
 
 ---
 
-## Connecting Hopfield networks to Restricted Boltzmann Machines
+### Connecting Hopfield networks to Restricted Boltzmann Machines
 
-**[ICLR 2021 - Selected for Oral Presentation (top 2%)](https://openreview.net/forum?id=RGJbergVIoO)**  
+**[ICLR 2021 - Selected for Oral Presentation](https://openreview.net/forum?id=RGJbergVIoO)**  
 We formally show that **Hopfield networks with correlated patterns** can be mapped to **Restricted Boltzmann Machines (RBMs) with orthogonal weights**.
 Experiments on the MNIST dataset demonstrate that this mapping provides a useful deterministic initialization to the RBM weights.
 Furthermore, the connection to interpretable Hopfield networks offers a lens for understanding the learning dynamics of RBMs.  

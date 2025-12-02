@@ -10,12 +10,20 @@ li {
 }
 </style>
 
+<!--
 ### Preprints
 - **2025** — **Smart, M.**, Bietti, A., and Sengupta, A. M.   
 [In-context denoising with one-layer  transformers: connections between attention and associative memory retrieval](https://arxiv.org/abs/2502.05164)   
 Accepted to ICML 2025 **(Oral Presentation)**. *arXiv:2502.05164*
+-->
 
 ### Peer-Reviewed Publications
+- **2025** — **Smart, M.**, Bietti, A., and Sengupta, A. M.   
+[In-context denoising with one-layer  transformers: connections between attention and associative memory retrieval](https://openreview.net/forum?id=F08lzoBgad)   
+International Conference on Machine Learning (ICML)  
+</span>
+**Selected for Oral Presentation (~1% of submissions)**
+
 - **2024** — **Smart, M.**, Shvartsman, S. Y., and Mönnigmann, M.   
 [Minimal motifs for habituating systems](https://www.pnas.org/doi/abs/10.1073/pnas.2409330121)   
 *Proceedings of the National Academy of Sciences*, 121(41), e2409330121
@@ -37,7 +45,7 @@ Accepted to ICML 2025 **(Oral Presentation)**. *arXiv:2502.05164*
 <span style="display:block; padding-bottom: 0.2em;">
 *International Conference on Learning Representations (ICLR)*
 </span>
-Selected for Oral Presentation [acceptance rate: 1.8%]
+**Selected for Oral Presentation (~ 2% of submissions)**
 
 - **2021** — \*Kirby, D., \*Rothschild, J., \***Smart, M.**, and Zilman, A.   
 [Pleiotropy enables specific and accurate signaling in the presence of ligand cross talk](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.103.042401)   
@@ -45,7 +53,6 @@ Selected for Oral Presentation [acceptance rate: 1.8%]
 *Physical Review E*, 103, 042401
 </span>
 **Denotes equal contribution*
-
 
 - **2021** — **Smart, M.**, Goyal, S., and Zilman, A.   
 [Roles of phenotypic heterogeneity and microenvironment feedback in early tumor development](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.103.032407)   
