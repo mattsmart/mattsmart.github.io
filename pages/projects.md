@@ -5,7 +5,7 @@ published: true
 layout: page
 ---
 
-<div class="projects-page">
+<div class="projects-page"  markdown="1">
 
 *A summary of recent research projects at the intersection of biology, learning, and computation.*
 
