@@ -74,7 +74,7 @@
    Project page spacing & link softening
    ------------------------------- */
 
-/* Softer global link color */
+/* Darker global link color (whole site) */
 a {
   color: #2b4f9c;
   text-decoration: none;
@@ -86,14 +86,14 @@ a:hover {
 }
 
 /* Nicer horizontal rule (the --- separators) */
-body.projects hr {
+body.projects-page hr {
   margin: 3rem 0;
   border: none;
   border-top: 1px solid #ddd;
 }
 
 /* Slightly better spacing for section headers (used on Projects page) */
-body.projects h3 {
+body.projects-page h3 {
   margin-top: 2.2rem;
   margin-bottom: 0.7rem;
 }

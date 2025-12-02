@@ -3,6 +3,7 @@ title: Projects
 permalink: /projects/
 published: true
 layout: page
+class: projects-page
 ---
 
 *A summary of recent research projects at the intersection of biology, learning, and computation.*
