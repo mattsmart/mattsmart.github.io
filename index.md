@@ -16,7 +16,7 @@ title: Home
     margin: 0 auto 1em auto !important;
   }
 }
-</style>
+</style> 
 
 <div class="profile-block" style="float: left; margin: 0 30px 20px 20px; text-align: center;">
   <img src="/assets/profile_avatar_hd.jpg" alt="Matthew Smart"
