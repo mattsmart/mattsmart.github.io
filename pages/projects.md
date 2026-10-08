@@ -11,25 +11,31 @@ layout: page
 
 ---
 
-### In-context denoising with one-layer transformers
+### In-context learning and associative memory
 
 In-context learning refers to the ability of models to generalize from examples presented only at inference time — without parameter updates.
 We study this behavior through the lens of **associative memory**, where a system retrieves stored patterns based on partial input.
  
-**[ICML 2025 - Selected for Oral Presentation](https://arxiv.org/abs/2502.05164)**  
+**[ICML 2025 - Selected for Oral Presentation](https://openreview.net/forum?id=F08lzoBgad)**  
 We introduce **in-context denoising** as a probe task to analyze how attention heads process information.
 We connect this behavior to associative memory (Hopfield networks and their modern, dense variants), with the **trained attention mechanism** acting as a single gradient step in a context-dependent associative memory landscape.  
 
+**[NeurIPS 2026 (to appear)](https://arxiv.org/abs/2605.29351)**  
+We extend this picture to deeper attention-only transformers in which every token is corrupted. 
+We find a **context- and depth-dependent associative memory landscape** governing inference: depth refines the context through particle dynamics.
+This **two-stage empirical Bayes** view gives a distinct statistical role to attention residuals, which preserve the noisy input as a query for posterior inference — the initial condition for a single gradient step on the refined landscape.  
+
 ---
 
-### Minimal motifs for habituating systems  
+### Habituation and transient computation  
 Habituation is a basic form of non-associative learning that enables organisms to suppress repetitive stimuli, yet it lacks a broadly accepted mathematical framework.
  
-**[PNAS, 2024](https://www.pnas.org/doi/10.1073/pnas.2409330121)**  
-We characterize this phenomenon and its various hallmarks mathematically. We identify the simplest dynamical circuits (**state-space models**) that can facilitate this capability.  
+We characterize this phenomenon and its hallmarks mathematically, and identify the simplest dynamical circuits (**state-space models**) that can produce it (**[PNAS, 2024](https://www.pnas.org/doi/10.1073/pnas.2409330121)**).
+We show that such a motif can be built as a simple analog electrical circuit (**[CDC, 2024](https://ieeexplore.ieee.org/document/10886642)**).
+Bringing these models to experiments, we find that reactivity and habituation vary widely across genetically identical flies yet can remain stable for weeks within an individual (**[PNAS, 2026](https://www.pnas.org/doi/10.1073/pnas.2524738123)**), and that thin films of a quantum material habituate to repeated electromagnetic stimuli (**[Advanced Science, 2026](https://doi.org/10.1002/advs.75984)**).
 
-**[IEEE Conference on Decision and Control (CDC), 2024](https://ieeexplore.ieee.org/document/10886642)**  
-We demonstrate that this elementary form of learning, observed across living systems, can be implemented in a simple analog (electrical) circuit.  
+**[Annual Review of Control, Robotics, and Autonomous Systems (in press) - Invited review](https://arxiv.org/abs/2608.00249)**  
+We study habituation as a form of transient computation from a behavioral (input–output) perspective, and connect it to broader topics in control and machine learning.  
 
 
 ---
@@ -68,6 +74,7 @@ The model reveals self-organized behaviors — including multi-stability of tiss
 ---
 
 ### Connecting Hopfield networks to Restricted Boltzmann Machines
+Hopfield networks and Restricted Boltzmann Machines are two classic energy-based models, one built to store memories and the other to learn the structure of data.
 
 **[ICLR 2021 - Selected for Oral Presentation](https://openreview.net/forum?id=RGJbergVIoO)**  
 We formally show that **Hopfield networks with correlated patterns** can be mapped to **Restricted Boltzmann Machines (RBMs) with orthogonal weights**.

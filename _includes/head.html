@@ -22,7 +22,8 @@
   <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
 
   <!-- Favicon or other theme assets -->
-  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" type="image/x-icon">
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="48x48">
+  <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
 
   <!-- Change how URL appears in discord etc. -->
   <meta property="og:title" content="{% if page.title != 'Home' and page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}">

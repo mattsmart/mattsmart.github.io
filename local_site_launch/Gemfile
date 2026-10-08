@@ -1,0 +1,4 @@
+source "https://rubygems.org"
+
+# Same Jekyll + minima versions that GitHub Pages builds with
+gem "github-pages", ">= 232", group: :jekyll_plugins

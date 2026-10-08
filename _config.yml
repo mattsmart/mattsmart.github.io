@@ -1,3 +1,4 @@
+title: Matthew Smart
 description: Learning and pattern formation across biological and artificial systems
 #Learning, memory, and adaptation across biological and artificial systems
 #Adaptive computation and structure in biological and artificial systems
@@ -13,3 +14,7 @@ nav_pages:
     url: /publications/
 #  - title: Miscellaneous  - uncomment to add to nav bar (if commented, still live but URL secret)
 #    url: /tutorial/
+
+# keep the local preview tooling out of the published site
+exclude:
+  - local_site_launch
