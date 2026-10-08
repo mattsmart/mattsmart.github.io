@@ -1,4 +1,15 @@
 source "https://rubygems.org"
 
 # Same Jekyll + minima versions that GitHub Pages builds with
-gem "github-pages", ">= 232", group: :jekyll_plugins
+gem "jekyll", "~> 3.10.0"
+gem "minima", "2.5.1"
+gem "kramdown-parser-gfm"
+
+group :jekyll_plugins do
+  gem "jekyll-feed"
+  gem "jekyll-seo-tag"
+end
+
+# Standard libraries that Jekyll 3 expects but newer Ruby no longer bundles
+gem "base64"
+gem "bigdecimal"
