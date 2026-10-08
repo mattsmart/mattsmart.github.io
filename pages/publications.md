@@ -45,7 +45,7 @@ Accepted to ICML 2025 **(Oral Presentation)**. *arXiv:2502.05164*
 <span style="display:block; padding-bottom: 0.2em;">
 *International Conference on Machine Learning (ICML) 2025*
 </span>
-**Selected for Oral Presentation (~ 1% of submissions)**  
+**Selected for oral presentation (top 1% of submissions)**  
 Invited for republication in the *JSTAT* Machine Learning 2026 special issue (to appear)
 
 - **2024** — **Smart, M.**, Shvartsman, S. Y., and Mönnigmann, M.   
@@ -69,7 +69,7 @@ Invited for republication in the *JSTAT* Machine Learning 2026 special issue (to
 <span style="display:block; padding-bottom: 0.2em;">
 *International Conference on Learning Representations (ICLR) 2021*
 </span>
-**Selected for Oral Presentation (~ 2% of submissions)**
+**Selected for oral presentation (top 2% of submissions)**
 
 - **2021** — \*Kirby, D., \*Rothschild, J., \***Smart, M.**, and Zilman, A.   
 [Pleiotropy enables specific and accurate signaling in the presence of ligand cross talk](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.103.042401)   
