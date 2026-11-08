@@ -21,16 +21,16 @@ Accepted to ICML 2025 **(Oral Presentation)**. *arXiv:2502.05164*
 
 <small>\* denotes equal contribution</small>
 
-- **2026** — \***Smart, M.**, \*Ganguly, S., Metya, N., Morozov, A. V., and Sengupta, A. M.   
-[Attention as In-Context Empirical Bayes: A Two-Stage View via Particle Dynamics](https://arxiv.org/abs/2605.29351)   
-*Conference on Neural Information Processing Systems (NeurIPS) 2026* (to appear)
-
-- **2026** — **Smart, M.**, Shvartsman, S. Y., and Mönnigmann, M.   
+- **2027** — **Smart, M.**, Shvartsman, S. Y., and Mönnigmann, M.   
 [Dynamical principles of habituation across substrates and scales](https://arxiv.org/abs/2608.00249)   
 <span style="display:block; padding-bottom: 0.2em;">
 *Annual Review of Control, Robotics, and Autonomous Systems* (in press)
 </span>
 **Invited review**
+
+- **2026** — \***Smart, M.**, \*Ganguly, S., Metya, N., Morozov, A. V., and Sengupta, A. M.   
+[Attention as In-Context Empirical Bayes: A Two-Stage View via Particle Dynamics](https://arxiv.org/abs/2605.29351)   
+*Conference on Neural Information Processing Systems (NeurIPS) 2026* (to appear)
 
 - **2026** — Patel, R. K., Zama, K., **Smart, M.**, Eathirajan, R., Seskar, I., Mandayam, N., Ni, G., Mönnigmann, M., and Ramanathan, S.   
 [Electromagnetic Radiation Stimulated Learning in Perovskite Nickelates](https://doi.org/10.1002/advs.75984)   
