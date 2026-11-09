@@ -46,7 +46,7 @@ Accepted to ICML 2025 **(Oral Presentation)**. *arXiv:2502.05164*
 *International Conference on Machine Learning (ICML) 2025*
 </span>
 **Selected for oral presentation (top 1% of submissions)**  
-Invited for republication in the *JSTAT* Machine Learning 2026 special issue (to appear)
+Invited for republication in the [*JSTAT* Machine Learning 2026 special issue](https://iopscience.iop.org/article/10.1088/1742-5468/aeb493)
 
 - **2024** — **Smart, M.**, Shvartsman, S. Y., and Mönnigmann, M.   
 [Minimal motifs for habituating systems](https://www.pnas.org/doi/abs/10.1073/pnas.2409330121)   
