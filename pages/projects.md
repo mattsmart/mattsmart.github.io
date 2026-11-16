@@ -35,7 +35,7 @@ We show that such a motif can be built as a simple analog electrical circuit (**
 Bringing this approach to experiments, we find that reactivity and habituation vary widely across genetically identical flies yet can remain stable for weeks within an individual (**[PNAS, 2026](https://www.pnas.org/doi/10.1073/pnas.2524738123)**),
 and that related models capture the attenuated response of nickelate films to repeated electromagnetic stimulation (**[Advanced Science, 2026](https://doi.org/10.1002/advs.75984)**).
 
-**[Annual Review of Control, Robotics, and Autonomous Systems (in press) - Invited review](https://arxiv.org/abs/2608.00249)**  
+**[Annual Review of Control, Robotics, and Autonomous Systems (2027) - Invited review](https://arxiv.org/abs/2608.00249)**  
 We study habituation as a form of transient computation from a behavioral (input–output) perspective, and connect it to broader topics in control and machine learning.  
 
 
