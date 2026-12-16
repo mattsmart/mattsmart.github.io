@@ -13,8 +13,6 @@ nav_pages:
     url: /projects/
   - title: Publications
     url: /publications/
-#  - title: Miscellaneous  - uncomment to add to nav bar (if commented, still live but URL secret)
-#    url: /tutorial/
 
 # keep the local preview tooling out of the published site
 exclude:
