@@ -26,7 +26,7 @@ Accepted to ICML 2025 **(Oral Presentation)**. *arXiv:2502.05164*
 <span style="display:block; padding-bottom: 0.2em;">
 *Annual Review of Control, Robotics, and Autonomous Systems* (in press)
 </span>
-**Invited review**
+**Invited review** 
 
 - **2026** — \***Smart, M.**, \*Ganguly, S., Metya, N., Morozov, A. V., and Sengupta, A. M.   
 [Attention as In-Context Empirical Bayes: A Two-Stage View via Particle Dynamics](https://arxiv.org/abs/2605.29351)   
